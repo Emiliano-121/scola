@@ -37,7 +37,10 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
         modifier = modifier
     )
 }
-
+Text(
+    text = "¿Cómo estan?"
+    modifier = modifier
+)
 @Preview(showBackground = true)
 @Composable
 fun GreetingPreview() {
